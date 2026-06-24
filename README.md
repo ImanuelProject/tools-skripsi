@@ -17,7 +17,7 @@
 | 3 | 📎 **Format Sitasi** | Format sitasi APA 7th / Chicago 17th otomatis |
 
 **Engine AI yang Didukung:**
-- 🚀 **Groq** (Llama 3 70B) — Respons cepat, gratis di [console.groq.com](https://console.groq.com)
+- 🚀 **Groq** (GPT-OSS 120B) — Respons cepat, gratis di [console.groq.com](https://console.groq.com)
 - ✨ **Google Gemini Flash** — Stabil & akurat, gratis di [aistudio.google.com](https://aistudio.google.com)
 
 ---

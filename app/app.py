@@ -49,7 +49,7 @@ def call_llm(prompt: str, engine: str) -> str:
 
 
 def _call_groq(prompt: str) -> str:
-    """Panggil Groq API menggunakan model llama3-70b-8192."""
+    """Panggil Groq API menggunakan model openai/gpt-oss-120b."""
     api_key = get_api_key("groq")
     if not api_key or api_key.startswith("gsk_YOUR"):
         return (
@@ -62,7 +62,7 @@ def _call_groq(prompt: str) -> str:
         from groq import Groq
         client = Groq(api_key=api_key)
         response = client.chat.completions.create(
-            model="llama3-70b-8192",
+            model="openai/gpt-oss-120b",
             messages=[
                 {
                     "role": "system",
@@ -369,7 +369,7 @@ with st.sidebar:
         "Pilih Provider AI:",
         options=["groq", "gemini"],
         format_func=lambda x: {
-            "groq": "🚀 Groq (Llama 3 70B)",
+            "groq": "🚀 Groq (GPT-OSS 120B)",
             "gemini": "✨ Google Gemini Flash",
         }[x],
         index=0,
@@ -381,9 +381,9 @@ with st.sidebar:
 
     if engine == "groq":
         st.info(
-            "**Groq — Llama 3 70B**\n\n"
-            "• Model: `llama3-70b-8192`\n"
-            "• Respons sangat cepat\n"
+            "**Groq — GPT-OSS 120B**\n\n"
+            "• Model: `openai/gpt-oss-120b`\n"
+            "• 120B parameter, ~500 tokens/detik\n"
             "• Free tier: [console.groq.com](https://console.groq.com)"
         )
     else:
