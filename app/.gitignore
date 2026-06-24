@@ -1,0 +1,10 @@
+# Secrets — JANGAN commit file ini
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
