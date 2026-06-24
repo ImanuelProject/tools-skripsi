@@ -83,7 +83,7 @@ def _call_groq(prompt: str) -> str:
 
 
 def _call_gemini(prompt: str) -> str:
-    """Panggil Google Gemini API menggunakan model gemini-1.5-flash."""
+    """Panggil Google Gemini API menggunakan model gemini-2.5-flash."""
     api_key = get_api_key("gemini")
     if not api_key or api_key.startswith("AIzaYOUR"):
         return (
@@ -95,7 +95,7 @@ def _call_gemini(prompt: str) -> str:
     try:
         import google.generativeai as genai
         genai.configure(api_key=api_key)
-        model = genai.GenerativeModel("gemini-1.5-flash")
+        model = genai.GenerativeModel("gemini-2.5-flash")
         
         system_instruction = (
             "Kamu adalah asisten akademik yang membantu mahasiswa Indonesia "
@@ -388,9 +388,9 @@ with st.sidebar:
         )
     else:
         st.info(
-            "**Google Gemini Flash**\n\n"
-            "• Model: `gemini-1.5-flash`\n"
-            "• Stabil dan akurat\n"
+            "**Google Gemini 2.5 Flash**\n\n"
+            "• Model: `gemini-2.5-flash`\n"
+            "• Stabil, reasoning, free tier\n"
             "• Free tier: [aistudio.google.com](https://aistudio.google.com)"
         )
 
